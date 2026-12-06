@@ -1,0 +1,5 @@
+{
+  "name": "done-ping",
+  "version": "0.2.0",
+  "description": "Sound and notification when a chat finishes a longer piece of work or waits for an answer"
+}

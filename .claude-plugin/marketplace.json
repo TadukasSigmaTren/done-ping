@@ -1,0 +1,12 @@
+{
+  "name": "done-ping",
+  "owner": { "name": "TadukasSigmaTren" },
+  "description": "Claude Code mod: sound and notification when a chat finishes or waits for you",
+  "plugins": [
+    {
+      "name": "done-ping",
+      "source": "./done-ping",
+      "description": "Sound and notification when a chat finishes longer work or waits for an answer (macOS and Windows)"
+    }
+  ]
+}
